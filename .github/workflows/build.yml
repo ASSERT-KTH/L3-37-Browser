@@ -67,7 +67,7 @@ jobs:
       
 
       - name: Archive production artifacts
-        uses: actions/upload-artifact@3446296876d12d4e3a0f3145a3c87e67bf0a16b5 # v1.0.0
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
         if: matrix.os == 'windows-latest'
         with:
           name: L337-win
